@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "995125360393",
+    "project_id": "smd-final-preparation",
+    "storage_bucket": "smd-final-preparation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:995125360393:android:d942a676775c323a8d45d8",
+        "android_client_info": {
+          "package_name": "com.example.smdfinalpreparation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmcBN3IRRIiPo4861IActXnF80v4HlAAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
