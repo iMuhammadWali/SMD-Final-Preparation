@@ -6,7 +6,9 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    tools:context=".MainActivity">
+    tools:context=".MainActivity"
+    android:windowSoftInputMode="adjustResize"
+    android:background="@color/white">
 
 <!--    I should use Firebase UI here. -->
     <androidx.recyclerview.widget.RecyclerView
@@ -39,11 +41,13 @@
                 android:layout_weight="1"
                 android:layout_height="50dp"
                 android:hint="Enter your prompt" />
-            <Button
+            <androidx.appcompat.widget.AppCompatButton
                 android:id="@+id/btnSend"
                 android:layout_width="50dp"
                 android:layout_height="50dp"
-                android:text=">"
+                android:text="Send"
+                android:background="@color/black"
+                android:textColor="@color/white"
                 android:textSize="6sp"/>
 
     </LinearLayout>

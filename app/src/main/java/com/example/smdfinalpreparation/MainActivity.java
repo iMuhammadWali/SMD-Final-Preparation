@@ -1,5 +1,6 @@
 package com.example.smdfinalpreparation;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.util.Log;
 import android.widget.EditText;
@@ -53,7 +54,10 @@ public class MainActivity extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            Insets systemBars = insets.getInsets(
+                    WindowInsetsCompat.Type.systemBars()
+                            | WindowInsetsCompat.Type.ime()
+            );
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
@@ -73,7 +77,8 @@ public class MainActivity extends AppCompatActivity {
         requestQueue = Volley.newRequestQueue(this);
         etPrompt = findViewById(R.id.etPrompt);
         findViewById(R.id.btnSend).setOnClickListener((v)->{
-            sendAiApiCall(etPrompt.getText().toString());
+//            sendAiApiCall(etPrompt.getText().toString());
+            startActivity(new Intent(this, Activity1.class));
         });
         adapter.registerAdapterDataObserver(new RecyclerView.AdapterDataObserver() {
             @Override
